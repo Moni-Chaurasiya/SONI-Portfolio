@@ -1,0 +1,5 @@
+- [ ] Replace `certifications` in `src/data.js` with objects containing `title`, `img`, `link`
+- [ ] Update `src/components/ResearchAchievements.jsx` to render certifications as clickable image links
+- [ ] Add minimal CSS styles in `src/styles.css` for certificate thumbnail grid/list
+- [ ] (Manual) Add real certificate images to `public/assets/` later and update `img` paths
+- [ ] (Manual) Run dev server and verify thumbnails open in a new tab
