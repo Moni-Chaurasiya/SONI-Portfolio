@@ -35,6 +35,21 @@ function SkillsInterests({ data }) {
         })}
       </div>
 
+      {data.skillCategories && (
+        <div className="skill-categories reveal">
+          {data.skillCategories.map((category) => (
+            <article key={category.title} className="skill-category-card">
+              <h3>{category.title}</h3>
+              <ul>
+                {category.skills.map((skill) => (
+                  <li key={skill}>{skill}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      )}
+
       <div className="interests-grid">
         {data.researchInterests.map((item) => {
           const Icon = iconMap[item.icon] || Icons.Circle;

@@ -32,9 +32,9 @@ function Hero({ data }) {
             </a>
             <a
               className="button button-secondary"
-              href="https://drive.google.com/file/d/1Sftmk5z9jSBkJ3MIY_MdqUB35Nj_XYsT/view?usp=sharing"
+              href="https://drive.google.com/file/d/1F23H3s80BkzSkklNlLdMnFa56WssIcTn/view?usp=sharing"
               target="_blank"
-              rel=""
+              rel="noreferrer"
             >
               Download CV <Download size={16} />
             </a>

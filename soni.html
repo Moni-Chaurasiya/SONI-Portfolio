@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <title>Soni Chaurasiya | Biology Educator | Researcher | Mentor</title>
+    <title>Soni Chaurasiya | Biology and Science Educator | Researcher | Mentor</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
         href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
@@ -1773,7 +1773,7 @@
      FOOTER
      ======================================================== -->
     <footer id="footer">
-        <div class="footer-copy">© 2025 Soni Chaurasiya | Biology Educator | Researcher | Mentor</div>
+        <div class="footer-copy">© 2025 Soni Chaurasiya | Biology and Science Educator | Researcher | Mentor</div>
         <div class="footer-quote" id="footerQuote"></div>
         <div class="footer-icons">
             <a href="#" title="LinkedIn">💼</a>
@@ -1814,8 +1814,8 @@
             r.innerHTML = DATA.roles.map((x, i) => (i ? '<span style="color:#aaa;margin:0 0.3rem">|</span>' : '') + `<span>${x}</span>`).join('');
             document.getElementById('heroLocation').innerHTML = `<span>📍</span>${DATA.location}`;
             const btns = document.getElementById('heroBtns');
-            [{ l: '⬇ Download Resume', c: 'hbtn-purple' }, { l: '🔬 Research Work', c: 'hbtn-pink' }, { l: '✉ Contact Me', c: 'hbtn-orange' }].forEach(b => {
-                const a = document.createElement('a'); a.href = '#';
+            [{ l: '⬇ Download Resume', c: 'hbtn-purple', href: 'https://drive.google.com/file/d/1F23H3s80BkzSkklNlLdMnFa56WssIcTn/view?usp=sharing' }, { l: '🔬 Research Work', c: 'hbtn-pink', href: '#research' }, { l: '✉ Contact Me', c: 'hbtn-orange', href: '#contact' }].forEach(b => {
+                const a = document.createElement('a'); a.href = b.href;
                 a.className = 'hbtn ' + b.c; a.textContent = b.l; btns.appendChild(a);
             });
         })();

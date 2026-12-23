@@ -30,7 +30,19 @@ function Experience({ experience }) {
                   <p className="experience-org">{item.org}</p>
                 </div>
               </div>
-              <span className="experience-period">{item.period}</span>
+              <div className="experience-period-row">
+                <span className="experience-period">{item.period}</span>
+                {item.certificate && (
+                  <a
+                    className="experience-certificate"
+                    href={item.certificate}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Certificate
+                  </a>
+                )}
+              </div>
               <ul className="experience-points">
                 {item.points.map((point) => (
                   <li key={point}>

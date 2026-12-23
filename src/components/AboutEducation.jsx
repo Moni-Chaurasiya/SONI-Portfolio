@@ -5,7 +5,7 @@ function AboutEducation({ data }) {
     <section id="about" className="section-about">
       <div className="section-header reveal">
         <div className="section-label">About</div>
-        <h2>Biology educator with research depth</h2>
+        <h2>Biology and Science educator with research depth</h2>
       </div>
 
       <div className="about-grid">
