@@ -1,8 +1,11 @@
 function Footer({ quote }) {
+  const year = new Date().getFullYear();
+
   return (
     <footer className="site-footer">
       <div className="footer-copy">
-        © 2025 Soni Chaurasiya | Biology and Science Educator | Researcher | Mentor
+        © {year} Soni Chaurasiya | Biology and Science Educator | Researcher |
+        Mentor
       </div>
       <div className="footer-quote">
         “{quote.text}” <span>{quote.author}</span>
