@@ -258,32 +258,32 @@ export const DATA = {
     {
       label: "Academic Excellence Certificate- M.Sc",
       bg: "linear-gradient(135deg,#f3d6ff,#fde4f0)",
-      img: "/assets/gallery-teaching1.png",
+      img: "/assets/gallery-teaching1.jpg",
     },
     {
       label: "HSNC Research Paper Presentation ",
       bg: "linear-gradient(135deg,#dbeafe,#c7ddff)",
-      img: "/assets/gallery-teaching2.png",
+      img: "/assets/gallery-teaching2.jpg",
     },
     {
       label: "Hands-on Laboratory Training",
       bg: "linear-gradient(135deg,#d4f7e7,#c3ede0)",
-      img: "/assets/gallery-lab1.png",
+      img: "/assets/gallery-lab1.jpg",
     },
     {
       label: "Pathology Lab Work",
       bg: "linear-gradient(135deg,#fff3cc,#fde89e)",
-      img: "/assets/gallery-lab2.png",
+      img: "/assets/gallery-lab2.jpg",
     },
     {
       label: "Research Project at BARC",
       bg: "linear-gradient(135deg,#ffe4d6,#ffd0bd)",
-      img: "/assets/gallery-research1.png",
+      img: "/assets/gallery-research1.jpg",
     },
     {
       label: "Presentation",
       bg: "linear-gradient(135deg,#d4f0d4,#b8e8b8)",
-      img: "/assets/gallery-nature1.png",
+      img: "/assets/gallery-nature1.jpg",
     },
     {
       label: "Community Work",
